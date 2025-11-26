@@ -1,0 +1,23 @@
+{
+	"name": "PlanoDeFundoEmBlocos5",
+	"plugin-id": "TiledBg",
+	"sid": 780709503379035,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"image": {
+		"width": 544,
+		"height": 306,
+		"originX": 0.5,
+		"originY": 0.5,
+		"originalSource": "",
+		"exportFormat": "lossless",
+		"exportQuality": 0.8,
+		"fileType": "image/png",
+		"imageSpriteId": 1763676,
+		"useCollisionPoly": true,
+		"tag": ""
+	}
+}

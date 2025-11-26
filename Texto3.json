@@ -1,0 +1,16 @@
+{
+	"name": "Texto3",
+	"plugin-id": "Text",
+	"sid": 544874959453955,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Anchor",
+			"name": "Âncora",
+			"sid": 658844689692382
+		}
+	],
+	"effectTypes": []
+}

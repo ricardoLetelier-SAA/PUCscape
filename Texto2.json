@@ -1,0 +1,21 @@
+{
+	"name": "Texto2",
+	"plugin-id": "Text",
+	"sid": 734103480723509,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "scrollto",
+			"name": "CentrarEm",
+			"sid": 259979874723170
+		},
+		{
+			"behaviorId": "Pin",
+			"name": "Fixar",
+			"sid": 375763204365770
+		}
+	],
+	"effectTypes": []
+}
